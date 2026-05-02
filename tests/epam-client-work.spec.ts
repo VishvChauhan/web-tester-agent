@@ -8,7 +8,7 @@ test('EPAM Services to Client Work navigation', async ({ page }) => {
   await expect(page).toHaveURL('https://www.epam.com/services');
   await expect(page.getByRole('heading', { name: 'Services' })).toBeVisible();
 
-  await page.getByRole('link', { name: 'view all case studies' }).click();
+  await page.getByRole('link', { name: 'Explore Our Client Work' }).click();
   await expect(page).toHaveURL('https://www.epam.com/services/client-work');
   await expect(page.getByText('Client Work').first()).toBeVisible();
 });
